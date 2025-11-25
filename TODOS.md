@@ -5,3 +5,4 @@
 4. Use more smart data container than `std::vector<std::vector<Cell>> SceneWidgetVisualizerTemplate::p;`, maybe something like [boost::multi_array](https://www.boost.org/doc/libs/latest/libs/multi_array/doc/user.html)
 5. Add translations of the application
 6. Add package manager which installs all dependencies, e.g. vcpkg which installs VTK
+7. Resolve TODOs inside source code
