@@ -8,3 +8,4 @@
 7. Resolve TODOs inside source code
 8. Add application settings (saved between application lauches), e.g.: starting angle in 3D mode.
 9. Correct rotations between VTK and QT - keep them always in sync
+10. Add contour line to 3D mode?
