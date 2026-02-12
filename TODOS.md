@@ -11,3 +11,4 @@
 10. Add contour line to 3D mode?
 11. Extract `.ui` from `SubstatesDockWidget.h` and `SubstatesDockWidget.cpp`
 12. Connect some logger e.g. https://github.com/gabime/spdlog
+13. Add feature for substate to auto-calculation min&max for each step - it can be used for gradient of dynamic floor field
