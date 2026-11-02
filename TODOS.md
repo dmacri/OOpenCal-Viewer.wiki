@@ -12,3 +12,4 @@
 11. Extract `.ui` from `SubstatesDockWidget.h` and `SubstatesDockWidget.cpp`
 12. Connect some logger e.g. https://github.com/gabime/spdlog
 13. Profile code to find bottlenecks
+14. Possibility of changing visualization of some cells. E.g. for crowd simulation add possibility of using people not squares. It can be done as plugin?
